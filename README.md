@@ -1,0 +1,14 @@
+# Hi, I'm Mário 👋
+
+Frontend developer working with **React** and **TypeScript**, with backend experience in **Node.js**. Based in the
+Azores, Portugal.
+
+## Projects
+
+- **[MyCollectionHub](https://github.com/MarioWork/my-collection-hub)**: a self-hosted app for tracking collections. React, Fastify, PostgreSQL. [Live demo](https://mariowork.github.io/my-collection-hub/)
+- **[Meter Reader](https://github.com/MarioWork/meter-reader)**: photograph a water meter, check the reading and email it. PWA with OCR and passkeys. [Live demo](https://mariowork.github.io/meter-reader/)
+- **[RetroAchievements for Steam Deck](https://github.com/MarioWork/retroachievements-decky)**: a Decky Loader plugin in React and Python. [Live demo](https://mariowork.github.io/retroachievements-decky/)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mario-vieira/)
