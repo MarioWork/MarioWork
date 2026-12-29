@@ -11,4 +11,4 @@ Azores, Portugal.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mario-vieira/)
+<a href="https://www.linkedin.com/in/mario-vieira/"><img src="assets/linkedin.svg" alt="" width="20" align="center" /> LinkedIn</a>
