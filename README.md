@@ -3,6 +3,8 @@
 Frontend developer working with **React** and **TypeScript**, with backend experience in **Node.js**. Based in the
 Azores, Portugal.
 
+Working professionally since 2019. Recently I restructured 10 projects around a shared base and a custom UI library.
+
 ## Projects
 
 - **[MyCollectionHub](https://github.com/MarioWork/my-collection-hub)**: a self-hosted app for tracking collections. React, Fastify, PostgreSQL. [Live demo](https://mariowork.github.io/my-collection-hub/)
