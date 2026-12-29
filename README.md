@@ -3,7 +3,8 @@
 Frontend developer working with **React** and **TypeScript**, with backend experience in **Node.js**. Based in the
 Azores, Portugal.
 
-Working professionally since 2019. Recently I restructured 10 projects around a shared base and a custom UI library.
+Working professionally since 2019. Recently I restructured 10 projects around a shared base by
+creating a **design system** with its own UI library.
 
 ## Projects
 
